@@ -1,0 +1,72 @@
+{
+  "option": {
+    "home": "Home",
+    "about": "About Us",
+    "categories": "Events",
+    "attendees": "Attendees"
+  },
+  "about": {
+    "title": "About us",
+    "content": "ACME Eventify Center is an Education Platform, part of ACME Corporation."
+  },
+  "home": {
+    "title": "Welcome",
+    "content": "Welcome to ACME Eventify Center."
+  },
+  "page-not-found": {
+    "title": "Page not found",
+    "content": "The path <strong>{{ invalid_path }}</strong> is not valid.",
+    "go-home": "Go Home"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "powered-by": "Powered by",
+    "and": "and"
+  },
+  "categories": {
+    "list-title": "Events",
+    "id": "ID",
+    "name": "Name",
+    "actions": "Actions",
+    "new": "New Event",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "category": {
+    "new-title": "Create New Event",
+    "edit-title": "Edit Event",
+    "name": "Name",
+    "create": "Create Event",
+    "update": "Update Event",
+    "cancel": "Cancel",
+    "error": {
+      "name-required": "Name is required"
+    }
+  },
+  "attendees": {
+    "list-title": "Attendees",
+    "id": "ID",
+    "title": "Title",
+    "description": "Description",
+    "category": "Event",
+    "actions": "Actions",
+    "new": "New Attendee",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "attendee": {
+    "new-title": "Create New Attendee",
+    "edit-title": "Edit Attendee",
+    "title": "Title",
+    "description": "Description",
+    "category": "Event",
+    "create": "Create Attendee",
+    "update": "Update Attendee",
+    "cancel": "Cancel",
+    "error": {
+      "title-required": "Title is required",
+      "description-required": "Description is required",
+      "category-required": "Event is required"
+    }
+  }
+}
