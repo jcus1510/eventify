@@ -1,9 +1,9 @@
 
 @startuml
-' Eventify Center Application - Domain-Driven Design Class Diagram (EventifyApi Added, AppComponent Included)
+' Registration Center Application - Domain-Driven Design Class Diagram (RegistrationApi Added, AppComponent Included)
 
 package "app" {
- package "eventify" {
+ package "registration" {
    package "domain.model" {
      class Event <<Entity>> {
        +name: string
@@ -12,11 +12,11 @@ package "app" {
      }
      class Attendee <<Entity>> {
        +title: string
-       +category: Event
+       +event: Event
        +getTitle(): string
        +setTitle(title: string): void
        +getEvent(): Event
-       +setEvent(category: Event): void
+       +setEvent(event: Event): void
      }
      Event "1" <|-- "*" Attendee : contains
    }
@@ -27,13 +27,13 @@ package "app" {
      class AttendeesApiEndpoint {
        // Inherits all methods and attributes from BaseApiEndpoint
      }
-     class EventifyApi {
+     class RegistrationApi {
        -attendeesEndpoint: AttendeesApiEndpoint
-       -categoriesEndpoint: EventsApiEndpoint
+       -eventsEndpoint: EventsApiEndpoint
        +getAttendees(): Observable<Attendee[]>
        +getAttendee(id: number): Observable<Attendee>
        +createAttendee(attendee: Attendee): Observable<Attendee>
-       // ...other methods for categories...
+       // ...other methods for events...
      }
      class EventAssembler <<Assembler>> {
        +toEntitiesFromResponse(response: EventsResponse): Event[]
@@ -53,35 +53,35 @@ package "app" {
      AttendeesApiEndpoint --> AttendeeAssembler : uses for conversion
      EventsApiEndpoint --|> app.shared.infrastructure.BaseApiEndpoint : extends
      AttendeesApiEndpoint --|> app.shared.infrastructure.BaseApiEndpoint : extends
-     EventifyApi --|> app.shared.infrastructure.BaseApi : extends
-     EventifyApi --> AttendeesApiEndpoint : delegates to
-     EventifyApi --> EventsApiEndpoint : delegates to
+     RegistrationApi --|> app.shared.infrastructure.BaseApi : extends
+     RegistrationApi --> AttendeesApiEndpoint : delegates to
+     RegistrationApi --> EventsApiEndpoint : delegates to
    }
    package "application" {
-     class EventifyStore <<Store>> {
-       +categories: Event[]
+     class RegistrationStore <<Store>> {
+       +events: Event[]
        +attendees: Attendee[]
        +getEvents(): Event[]
        +getAttendees(): Attendee[]
-       +addEvent(category: Event): void
+       +addEvent(event: Event): void
        +addAttendee(attendee: Attendee): void
-       +updateEvent(category: Event): void
+       +updateEvent(event: Event): void
        +updateAttendee(attendee: Attendee): void
-       +removeEvent(categoryId: string): void
+       +removeEvent(eventId: string): void
        +removeAttendee(attendeeId: string): void
      }
-     EventifyStore --> Event : manages
-     EventifyStore --> Attendee : manages
+     RegistrationStore --> Event : manages
+     RegistrationStore --> Attendee : manages
    }
    package "presentation.views" {
      class EventForm <<Component>> {
-       +store: EventifyStore
+       +store: RegistrationStore
        +isEdit: boolean
-       +categoryId: number | null
+       +eventId: number | null
        +submit(): void
      }
      class EventList <<Component>> {
-       +store: EventifyStore
+       +store: RegistrationStore
        +displayedColumns: string[]
        +editEvent(id: number): void
        +deleteEvent(id: number): void
@@ -89,23 +89,23 @@ package "app" {
        +ngAfterViewChecked(): void
      }
      class AttendeeForm <<Component>> {
-       +store: EventifyStore
-       +categories: any
+       +store: RegistrationStore
+       +events: any
        +isEdit: boolean
        +attendeeId: number | null
      }
      class AttendeeList <<Component>> {
-       +store: EventifyStore
+       +store: RegistrationStore
        +displayedColumns: string[]
        +editAttendee(id: number): void
        +deleteAttendee(id: number): void
        +navigateToNew(): void
        +ngAfterViewChecked(): void
      }
-     EventForm ..> EventifyStore : uses
-     EventList ..> EventifyStore : uses
-     AttendeeForm ..> EventifyStore : uses
-     AttendeeList ..> EventifyStore : uses
+     EventForm ..> RegistrationStore : uses
+     EventList ..> RegistrationStore : uses
+     AttendeeForm ..> RegistrationStore : uses
+     AttendeeList ..> RegistrationStore : uses
    }
  }
  package "shared" {

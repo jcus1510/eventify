@@ -1,7 +1,7 @@
 {
-  "name": "eventify-center",
+  "name": "registration-center",
   "version": "1.0.0",
-  "description": "ACME Eventify Center Application",
+  "description": "ACME Registration Center Application",
   "author": "Open-Source Applications Development Team",
   "license": "MIT",
   "scripts": {

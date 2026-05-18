@@ -2,16 +2,16 @@
   "option" : {
     "home": "Inicio",
     "about": "Acerca de",
-    "categories": "Categorías",
+    "events": "Categorías",
     "attendees": "Cursos"
   },
   "about": {
     "title": "Acerca de nosotros",
-    "content": "ACME Eventify Center es una plataforma educativa, parte de ACME Corporation."
+    "content": "ACME Registration Center es una plataforma educativa, parte de ACME Corporation."
   },
   "home": {
     "title": "Bienvenido",
-    "content": "Bienvenido a ACME Eventify Center."
+    "content": "Bienvenido a ACME Registration Center."
   },
   "page-not-found": {
     "title": "Página no encontrada",
@@ -23,7 +23,7 @@
     "powered-by": "Desarrollado con",
     "and": "y"
   },
-  "categories": {
+  "events": {
     "list-title": "Categorías",
     "id": "ID",
     "name": "Nombre",
@@ -32,7 +32,7 @@
     "edit": "Editar",
     "delete": "Eliminar"
   },
-  "category": {
+  "event": {
     "new-title": "Crear Nueva Categoría",
     "edit-title": "Editar Categoría",
     "name": "Nombre",
@@ -48,7 +48,7 @@
     "id": "ID",
     "title": "Título",
     "description": "Descripción",
-    "category": "Categoría",
+    "event": "Categoría",
     "actions": "Acciones",
     "new": "Nuevo Curso",
     "edit": "Editar",
@@ -59,14 +59,14 @@
     "edit-title": "Editar Curso",
     "title": "Título",
     "description": "Descripción",
-    "category": "Categoría",
+    "event": "Categoría",
     "create": "Crear Curso",
     "update": "Actualizar Curso",
     "cancel": "Cancelar",
     "error": {
       "title-required": "El título es obligatorio",
       "description-required": "La descripción es obligatoria",
-      "category-required": "La categoría es obligatoria"
+      "event-required": "La categoría es obligatoria"
     }
   }
 }

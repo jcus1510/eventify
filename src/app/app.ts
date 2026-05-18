@@ -16,7 +16,7 @@ export class App {
   /**
    * Signal for the application title.
    */
-  protected readonly title = signal('eventify-center');
+  protected readonly title = signal('registration-center');
 
   /**
    * Translation service instance.
