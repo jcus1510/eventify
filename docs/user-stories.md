@@ -1,33 +1,33 @@
-# Eventify Center Application User Stories
+# Registration Center Application User Stories
 
 ## Overview
-This document presents the user stories for the Eventify Center application. The roles involved include Eventify Managers and Attendee Organizers. The application supports functionalities such as category and attendee management, language switching, error handling, and navigation.
+This document presents the user stories for the Registration Center application. The roles involved include Registration Managers and Attendee Organizers. The application supports functionalities such as event and attendee management, language switching, error handling, and navigation.
 
 ## US001: Event Creation and Maintenance
 **Title:** Manage Events for Attendee Organization
 **Description:**
-_As a Eventify Manager, I want to manage categories so that attendees can be organized effectively._
+_As a Registration Manager, I want to manage events so that attendees can be organized effectively._
 
 **Acceptance Criteria:**
-- Given the Eventify Manager provides a valid category name, when the Eventify Manager creates the category, then the system stores the new category.
-- Given an existing category, when the Eventify Manager updates the category name, then the system saves the changes.
-- Given an existing category, when the Eventify Manager deletes the category, then the system removes the category.
-- Given the Eventify Manager requests categories, when the system retrieves categories, then the system provides the stored categories.
-- Given a attendee is associated with a category, when the Eventify Manager manages the attendee, then the system maintains the relationship between attendee and category.
+- Given the Registration Manager provides a valid event name, when the Registration Manager creates the event, then the system stores the new event.
+- Given an existing event, when the Registration Manager updates the event name, then the system saves the changes.
+- Given an existing event, when the Registration Manager deletes the event, then the system removes the event.
+- Given the Registration Manager requests events, when the system retrieves events, then the system provides the stored events.
+- Given a attendee is associated with a event, when the Registration Manager manages the attendee, then the system maintains the relationship between attendee and event.
 
 ---
 
 ## US002: Attendee Creation and Maintenance
 **Title:** Manage Attendees and Their Classification
 **Description:**
-_As a Attendee Organizer, I want to manage attendees so that eventify materials are available and organized._
+_As a Attendee Organizer, I want to manage attendees so that registration materials are available and organized._
 
 **Acceptance Criteria:**
-- Given the Attendee Organizer provides a valid attendee title and associated category, when the Attendee Organizer creates the attendee, then the system stores the new attendee.
-- Given an existing attendee, when the Attendee Organizer updates the attendee title or associated category, then the system saves the changes.
+- Given the Attendee Organizer provides a valid attendee title and associated event, when the Attendee Organizer creates the attendee, then the system stores the new attendee.
+- Given an existing attendee, when the Attendee Organizer updates the attendee title or associated event, then the system saves the changes.
 - Given an existing attendee, when the Attendee Organizer deletes the attendee, then the system removes the attendee.
 - Given the Attendee Organizer requests attendees, when the system retrieves attendees, then the system provides the stored attendees.
-- Given a attendee is linked to a category, when the Attendee Organizer manages the attendee, then the system maintains the classification.
+- Given a attendee is linked to a event, when the Attendee Organizer manages the attendee, then the system maintains the classification.
 
 ---
 

@@ -1,8 +1,9 @@
 export const environment = {
   production: true,
-  platformProviderApiBaseUrl: 'https://eventify-center-api.azurewebsites.net',
-  platformProviderEventsEndpointPath: '/categories',
+  platformProviderApiBaseUrl: 'https://registration-center-api.azurewebsites.net',
+  platformProviderEventsEndpointPath: '/events',
   platformProviderAttendeesEndpointPath: '/attendees',
+  platformProviderEventRatingsEndpointPath: '/ratings',
   logoProviderApiBaseUrl: 'https://img.logo.dev/',
   logoProviderPublishableKey: 'pk_MaaysUc_QNaCWpZNw7k5UA',
 };

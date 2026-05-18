@@ -37,7 +37,7 @@ export class Layout {
   options = signal([
     {link: '/home', label: 'option.home'},
     {link: '/about', label: 'option.about'},
-    {link: '/eventify/categories', label: 'option.categories'},
-    {link: '/eventify/attendees', label: 'option.attendees'}
+    {link: '/registration/events', label: 'option.events'},
+    {link: '/registration/attendees', label: 'option.attendees'}
   ]);
 }

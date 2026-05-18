@@ -2,16 +2,16 @@
   "option": {
     "home": "Home",
     "about": "About Us",
-    "categories": "Events",
+    "events": "Events",
     "attendees": "Attendees"
   },
   "about": {
     "title": "About us",
-    "content": "ACME Eventify Center is an Education Platform, part of ACME Corporation."
+    "content": "ACME Registration Center is an Education Platform, part of ACME Corporation."
   },
   "home": {
     "title": "Welcome",
-    "content": "Welcome to ACME Eventify Center."
+    "content": "Welcome to ACME Registration Center."
   },
   "page-not-found": {
     "title": "Page not found",
@@ -23,7 +23,7 @@
     "powered-by": "Powered by",
     "and": "and"
   },
-  "categories": {
+  "events": {
     "list-title": "Events",
     "id": "ID",
     "name": "Name",
@@ -32,7 +32,7 @@
     "edit": "Edit",
     "delete": "Delete"
   },
-  "category": {
+  "event": {
     "new-title": "Create New Event",
     "edit-title": "Edit Event",
     "name": "Name",
@@ -48,7 +48,7 @@
     "id": "ID",
     "title": "Title",
     "description": "Description",
-    "category": "Event",
+    "event": "Event",
     "actions": "Actions",
     "new": "New Attendee",
     "edit": "Edit",
@@ -59,14 +59,14 @@
     "edit-title": "Edit Attendee",
     "title": "Title",
     "description": "Description",
-    "category": "Event",
+    "event": "Event",
     "create": "Create Attendee",
     "update": "Update Attendee",
     "cancel": "Cancel",
     "error": {
       "title-required": "Title is required",
       "description-required": "Description is required",
-      "category-required": "Event is required"
+      "event-required": "Event is required"
     }
   }
 }
